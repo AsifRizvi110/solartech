@@ -8,7 +8,7 @@ const panels = [
     capacity: '550W',
     efficiency: '21.3%',
     warranty: '25 Years',
-    image: 'src/pages/images/solar3.jpg',
+    image: '/images/solar3.jpg',
   },
   {
     id: 2,
@@ -16,7 +16,7 @@ const panels = [
     capacity: '600W',
     efficiency: '22.5%',
     warranty: '30 Years',
-    image: 'src/pages/images/solar2.jpg',
+    image: '/images/solar2.jpg',
   },
   {
     id: 3,
@@ -24,7 +24,7 @@ const panels = [
     capacity: '450W',
     efficiency: '20.8%',
     warranty: '25 Years',
-    image: 'src/pages/images/solor1.jpg',
+    image: '/images/solor1.jpg',
   }
 ];
 

@@ -10,7 +10,7 @@ const inverters = [
     capacity: '5kW',
     type: 'On-grid',
     efficiency: '98.4%',
-    image: 'src/pages/images/hopwind.jpg',
+    image: '/images/hopwind.jpg',
     features: ['MPPT technology', 'Smart monitoring', 'High efficiency', 'IP65 protection'],
     specs: {
       voltage: '220V/230V',
@@ -26,7 +26,7 @@ const inverters = [
     capacity: '10kW',
     type: 'Hybrid',
     efficiency: '97.6%',
-    image: 'src/pages/images/hop2.jpg',
+    image: '/images/hop2.jpg',
     features: ['Dual MPPT', 'Battery ready', 'Seamless backup', 'App control'],
     specs: {
       voltage: '380V/400V',
@@ -42,7 +42,7 @@ const inverters = [
     capacity: '3kW',
     type: 'On-grid',
     efficiency: '97.3%',
-    image: 'src/pages/images/hop3.jpg',
+    image: '/images/hop3.jpg',
     features: ['Compact design', 'Ultra-low startup', 'Fanless cooling', 'AFCI protection'],
     specs: {
       voltage: '220V/230V',
@@ -58,7 +58,7 @@ const inverters = [
     capacity: '5kW',
     type: 'Hybrid',
     efficiency: '97.5%',
-    image: 'src/pages/images/hop4.png',
+    image: '/images/hop4.png',
     features: ['Multiple work modes', 'High charge/discharge', 'BMS communication', 'Off-grid capability'],
     specs: {
       voltage: '220V/230V',
